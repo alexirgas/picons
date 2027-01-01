@@ -30,6 +30,7 @@ https://raw.githubusercontent.com/alexirgas/picons/main/PICONS/PICONS%20EPGX/Д�
 
 - `PICONS/PICONS EPGX` — названия файлов совпадают с названиями каналов в EPG epgx.
 - `PICONS/PICONS LIGHT` — те же пиконы, переименованные под каналы EPG light. Если канала в light нет, имя файла осталось исходным.
+- `PICONS/YOSSO + TV.TEAM + IPTVCINEMA + IPTVIN` и `PICONS/LIGHT+TV.TEAM+YOSSO+IPTVIN` — пиконы двух листов: по папке на лист, файл называется как канал в листе. Это копия папок с сайта, плееры берут картинки оттуда.
 - `PICONS/index-epgx.csv`, `index-light.csv`, `index-extra-from-light.csv` — таблицы соответствия файлов каналам и причины, по которым часть пиконов не скачалась.
 
 ## Источники и использование
